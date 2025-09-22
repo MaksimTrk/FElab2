@@ -1,0 +1,55 @@
+.container {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.flag {
+  width: 200px;
+  height: 200px;
+  background: red;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.flag-pos .cross {
+  position: relative;
+  width: 40px;
+  height: 120px;
+  background: white;
+  border-radius: 6px;
+}
+
+.flag-pos .cross::after {
+  content: "";
+  position: absolute;
+  top: 40px;
+  left: -40px;
+  width: 120px;
+  height: 40px;
+  background: white;
+  border-radius: 6px;
+}
+
+.flag-trans .cross {
+  width: 40px;
+  height: 120px;
+  background: white;
+  border-radius: 6px;
+}
+
+.flag-trans .cross::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 120px;
+  background: white;
+  border-radius: 6px;
+
+  transform: rotate(90deg);
+}
+
+
